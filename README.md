@@ -61,7 +61,7 @@
 |---|---|
 | **Venue** | X Seminário de Inovações Curriculares · UNICAMP · 4–6 November 2025 |
 | **Format** | Comunicação Oral Virtual · Peer-reviewed |
-| **Authors** | Fabiano R. de Souza · Denise da Vinha Ricieri · Rafaela V. G. Barreto · Adriana M. G. de Farias |
+| **Authors** | Fabiano R. de Souza · Denise da Vinha Ricieri · Raphaela V. G. Barreto · Adriana M. G. de Farias |
 
 🌐 [One-page brief — EN](https://mrdesouzaphd-cmyk.github.io/Multilingual-LLM-Research-Hub/emo-ai.html) · 🇧🇷 [Resumo — PT](https://mrdesouzaphd-cmyk.github.io/Multilingual-LLM-Research-Hub/emo-ai-pt.html) · 🎥 [Presentation Part 1](https://www.youtube.com/watch?v=NWPI6LjiSiM&t=102s) · 🎥 [Presentation Part 2](https://www.youtube.com/watch?v=_ulw3WDSQYs&t=57s)
 
