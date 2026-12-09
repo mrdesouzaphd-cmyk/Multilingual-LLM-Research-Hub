@@ -3,7 +3,7 @@
 > **DrDeSouzAI 🧠⚡** · *I lead educators to amplify AI expertise.*
 > *Lidero educadores para ampliar sua expertise em IA.*
 
-[![CoBICET 2023](https://img.shields.io/badge/CoBICET-2023-1f3a5f)](https://www.even3.com.br/cobicet2023) [![peer-reviewed](https://img.shields.io/badge/peer--reviewed-full%20paper-2d6a4f)]() [![first author](https://img.shields.io/badge/first%20author-Fabino%20R.%20de%20Souza-c77dff)]() [![languages](https://img.shields.io/badge/languages-EN%20%7C%20PT--BR-f4a261)]() [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--6205--0580-a7c957)](https://orcid.org/0000-0002-6205-0580)
+[![CoBICET 2023](https://img.shields.io/badge/CoBICET-2023-1f3a5f)](https://www.even3.com.br/cobicet2023) [![peer-reviewed](https://img.shields.io/badge/peer--reviewed-full%20paper-2d6a4f)]() [![first author](https://img.shields.io/badge/first%20author-Fabiano%20R.%20de%20Souza-c77dff)]() [![languages](https://img.shields.io/badge/languages-EN%20%7C%20PT--BR-f4a261)]() [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--6205--0500-a7c957)](https://orcid.org/0000-0002-6205-0500)
 
 📄 [Read the paper (PDF)](paper.pdf) · 🌐 [One-page brief — EN](https://mrdesouzaphd-cmyk.github.io/Multilingual-LLM-Research-Hub/) · 🇧🇷 [Resumo de uma página — PT](https://mrdesouzaphd-cmyk.github.io/Multilingual-LLM-Research-Hub/index-pt.html) · 🧪 [Methodology breakdown](methodology.md) · 📡 [Subscribe to the newsletter](https://multidisciplinaryai.substack.com)
 
@@ -253,7 +253,7 @@ Uma sequência estruturada de três perfis de prompts — Contexto, Demo-CoT e P
 
 I bridge cutting-edge AI research and classroom practice — translating complex technical releases into actionable insights for educators, scientists, and training professionals worldwide.
 
-📬 [multidisciplinaryai.substack.com](https://multidisciplinaryai.substack.com) · 🔗 [LinkedIn](https://www.linkedin.com/in/fabianordesouza/) · 🆔 [ORCID](https://orcid.org/0000-0002-6205-0580) · 🎓 [Lattes](http://lattes.cnpq.br) · ✉️ mrdesouzaphd@gmail.com
+📬 [multidisciplinaryai.substack.com](https://multidisciplinaryai.substack.com) · 🔗 [LinkedIn](https://www.linkedin.com/in/fabianordesouza/) · 🆔 [ORCID](https://orcid.org/0000-0002-6205-0500) · 🎓 [Lattes](http://lattes.cnpq.br) · ✉️ mrdesouzaphd@gmail.com
 
 ---
 
